@@ -1,0 +1,22 @@
+# Local editor state and generated Python files
+.DS_Store
+__pycache__/
+*.py[cod]
+node_modules/
+*.blend[0-9]*
+/.local/
+
+# Standalone release downloads and editable model attachments
+/*.zip
+/models/**/*.glb
+/models/**/*.blend
+
+# Intermediate Blender camera renders
+/previews/play/
+
+# Personal save exports. The game ships its own examples and test fixture.
+*.qichuan.json
+*.qichuan.json.gz
+!/examples/*.qichuan.json
+!/examples/*.qichuan.json.gz
+!/benchmarks/澄浦-三十万人.qichuan.json.gz

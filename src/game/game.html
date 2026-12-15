@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#143d3d">
+<title>栖川 · 城市规划与治理</title>
+<style>/* CSS */</style>
+</head>
+<body>
+<main id="game" data-screen="menu" aria-label="栖川">
+  <section id="screen" aria-label="主菜单"></section>
+  <section id="hud" hidden aria-label="城市管理">
+    <div id="top"></div>
+    <div id="govern"></div>
+    <div id="objective"></div>
+    <div id="coach" role="region" aria-label="新手教学" aria-live="polite"></div>
+    <div id="alerts"></div>
+    <div id="camera"></div>
+    <div id="dock">
+      <div id="time"></div>
+      <div id="tools"></div>
+      <div id="report"></div>
+    </div>
+    <div id="choices"></div>
+    <div id="siteTip" hidden></div>
+    <div id="surveyTip" hidden></div>
+    <div id="jump" hidden></div>
+    <div id="checkpoint" role="status" hidden>自动保存中</div>
+    <div id="mapTags"></div>
+    <div id="residentPin" aria-hidden="true" hidden></div>
+  </section>
+  <section id="walkHud" aria-label="街景踏勘" hidden></section>
+  <aside id="panel" hidden aria-label="城市详情"></aside>
+  <div id="shade" hidden><section id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></section></div>
+  <dialog id="reading" aria-labelledby="readTitle" aria-describedby="readState">
+    <h2 id="readTitle">载入城市</h2>
+    <p id="readState" role="status"></p>
+    <progress id="readPercent" max="100" aria-label="读档进度"></progress>
+    <div><output id="readValue" aria-live="off"></output><button type="button" class="btn" id="readAbort">取消载入</button></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div id="notice" role="status"><span></span>正在载入栖川…</div>
+  <input type="file" id="import" accept=".json,.qichuan,.gz,application/json,application/gzip" hidden>
+</main>
+<noscript>请启用 JavaScript 以运行栖川。</noscript>
+<!-- PLAYABLE CASES -->
+<script type="module">/* CONTENT */</script>
+</body>
+</html>

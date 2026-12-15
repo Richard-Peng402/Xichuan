@@ -1,0 +1,128 @@
+/* The library is a full-width catalogue with a separate live WebGL view. */
+#library{position:fixed;inset:0;z-index:100;background:var(--paper);display:grid;grid-template-rows:auto minmax(0,1fr);user-select:none;-webkit-user-select:none}
+#library h1,#library h2{margin:0;line-height:1.25}
+.libTop,.libTools,.libThemes,.libFilters,.libFilters label,.libChoose,.libBar,.libProps,.libCount,.libTop button,.libBar button,.libFilters button,.libChoose button,.libEmpty button{display:flex;align-items:center;gap:8px}
+.libTop{color:var(--white);background:#113f3b;padding:12px clamp(15px,2.2vw,40px);gap:13px}
+.libTop .seal{color:var(--gold);flex:none}
+.libTop h1{font-size:20px;letter-spacing:.1em;white-space:nowrap}
+.libTop>span{border-left:1px solid #ffffff45;padding-left:16px;font-size:13px;color:#dbe9dc;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.libTools{margin-left:auto}
+.libTop button,.libFilters button,.libChoose button,.libBar button,.libEmpty button{justify-content:center;padding:7px 12px;border-radius:6px;color:var(--sea);border:1px solid #b7c7bb;font-weight:550;white-space:nowrap;min-height:36px}
+.libTop button{color:#fff9ec;border-color:#d2ede240}
+.libTop button:hover,.libTop button:focus-visible{background:#ffffff1a;outline-color:var(--gold)}
+.libBody{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);min-height:0}
+.libIndex{display:grid;grid-template-rows:auto auto auto 1fr;min-height:0;min-width:0;padding:0 clamp(14px,2vw,36px);border-right:1px solid #b8c6b9}
+.libThemes{border-bottom:1px solid var(--line);justify-content:space-between;gap:0}
+.libThemes button{padding:16px 0 13px;flex:auto;font-size:16px;border-bottom:3px solid transparent;font-weight:550;color:var(--muted)}
+.libThemes button[aria-pressed=true]{color:var(--sea);border-color:var(--sea);font-weight:700}
+.libThemes button:hover,.libFilters button:hover,.libChoose button:hover,.libEmpty button:hover,.libBar button:hover{background:#e3eade}
+.libFilters{margin-top:16px}
+.libFilters label{flex:auto;min-width:0;position:relative}
+.libFilters label .icon{position:absolute;left:11px;color:var(--muted)}
+#library .libFilters input{width:100%;padding-left:36px;height:38px}
+.libFilters select,.libFilters button{height:38px}
+.libCount{justify-content:space-between;margin:6px 0;font-size:13px;color:var(--muted)}
+#libFamily{color:var(--sea);font-weight:600;background:transparent;padding:0 3px;border:0;min-height:32px}
+.libGrid{grid-auto-rows:max-content;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,clamp(149px,13.5vw,230px)),1fr));align-content:start;gap:14px 12px;padding:4px 5px 24px;margin:0 -5px;min-height:0}
+.libTile{display:grid;grid-template-rows:max-content max-content max-content;position:relative;min-width:0;overflow:hidden;background:#fffef9;border-radius:9px;box-shadow:0 0 0 1px #d6d7ca,0 2px 5px #62532e0b;padding:0 0 11px;text-align:left}
+.libTile[aria-pressed=true]{box-shadow:0 0 0 2.5px var(--sea);background:#e4eee2}
+.libTile:hover{box-shadow:0 0 0 2px #62968b}
+.libTile img{width:100%;aspect-ratio:10/7;background:#f2eddf}
+.libTile strong,.libTile small{padding:0 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.libTile strong{font-size:15px;margin:9px 0 4px;font-weight:650}
+.libTile small{color:var(--muted);font-size:12px}
+.libTile>.icon{position:absolute;right:9px;top:8px;color:var(--sea);fill:var(--sea);filter:drop-shadow(0 1px 2px #fff)}
+.libFilters button[aria-pressed=true],.libChoose button[aria-pressed=true]{color:var(--sea);background:#e2eddf;border-color:var(--sea)}
+#library [aria-pressed=true] .icon{fill:var(--sea)}
+.libFocus{display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;min-width:0;background:#f4f1e5}
+.libStage{position:relative;min-height:0;background:#b5c8bd;overflow:hidden}
+.libScene,.libScene canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.libBar,.libAlert{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);border-radius:9px;padding:4px;background:#fffdf5f5;gap:1px;box-shadow:var(--shade);max-width:98%;overflow:auto}
+.libBar button{font-size:13px;padding:5px 9px;min-height:33px;border:0;flex:none}
+.libAlert{bottom:auto;top:12px;padding:8px 15px;color:var(--warn)}
+.libMeta{padding:clamp(15px,2vw,35px);background:#fffef8;border-top:1px solid #ccd6c8}
+.libCode{font-size:13px;color:var(--sea);letter-spacing:.08em;font-weight:600;margin-bottom:6px}
+.libData h2{font-size:clamp(23px,2.2vw,37px);letter-spacing:.05em;font-family:"Songti SC","STSong","SimSun",serif}
+.libProps{gap:0;margin:13px 0 9px;font-weight:600;flex-wrap:wrap;font-size:14px}
+.libProps span+span{padding-left:12px;margin-left:12px;border-left:1px solid #bdc6ba}
+.libData p{font-size:14px;color:var(--muted);margin:0 0 16px;line-height:1.7;min-height:3.4em}
+.libChoose button{min-height:44px;padding:8px 19px;font-size:15px}
+.libChoose [data-lib=apply]{flex:auto;border-color:var(--sea);background:var(--sea);color:#fffef4}
+.libChoose [data-lib=apply]:hover{background:var(--accent)}
+.libEmpty{grid-column:1/-1;padding:50px 5px;text-align:center;color:var(--muted)}
+.libEmpty button{margin:14px auto}
+#tools button.libShortcut{color:#14574f;background:#dceadd}
+#tools button.libShortcut:hover{background:#c9decd}
+#choices .design .libSelected{max-width:220px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+@media(max-width:1040px){
+  .libBody{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .libFilters{gap:5px}
+  .libFilters button,.libBar button{padding-inline:7px}
+  .libProps{font-size:12px}
+  .libTop>span{display:none}
+}
+@media(max-height:690px){
+  .libTop{padding-block:7px}
+  .libThemes button{padding:10px 0}
+  .libMeta{padding:12px 16px}
+  .libData h2{font-size:22px}
+  .libData p{margin:4px 0 9px;line-height:1.5;min-height:0;font-size:13px}
+  .libProps{margin:6px 0}
+  .libChoose button{min-height:35px}
+}
+@media(max-width:720px) and (orientation:portrait){
+  .libBody{display:flex;flex-direction:column-reverse}
+  .libIndex{flex:1;border:none;padding:0 11px}
+  .libTop{gap:7px;padding:7px 10px}
+  .libTop h1{font-size:16px}
+  .libTop .seal{width:22px}
+  .libTop button{font-size:12px;gap:3px;min-height:32px;padding:5px 7px}
+  .libTools{gap:5px}
+  .libFocus{height:46%;grid-template-rows:minmax(0,1fr) auto}
+  .libMeta{padding:8px 11px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .libData{flex:1;min-width:0}
+  .libCode{margin:0;font-size:10px}
+  .libData h2{font-size:18px;margin:2px 0!important}
+  .libData p{display:none}
+  .libProps{font-size:10px;margin:0;line-height:1.4}
+  .libProps span+span{padding-left:5px;margin-left:5px}
+  .libChoose{gap:5px}
+  .libChoose button{min-height:37px;font-size:13px;padding:6px 9px;gap:4px}
+  .libChoose button:first-child{font-size:0;gap:0}
+  .libBar{bottom:6px;padding:2px}
+  .libBar button{font-size:12px;min-height:28px;padding-inline:7px}
+  .libThemes button{font-size:14px;padding:9px 0 7px}
+  .libFilters{margin-top:7px;font-size:13px}
+  #library .libFilters input,.libFilters button,.libFilters select{min-height:32px;height:33px}
+  .libFilters button{gap:3px}
+  .libCount{margin:0;font-size:12px}
+  .libGrid{grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:10px}
+  .libTile strong,.libTile small{padding:0 8px}
+}
+@media(max-height:510px) and (orientation:landscape){
+  .libTop .seal,.libData p,.libCode{display:none}
+  .libTop{padding:4px 12px}
+  .libTop button{min-height:30px;font-size:12px;padding:4px 8px}
+  .libMeta{padding:6px 10px}
+  .libChoose button{min-height:30px;font-size:13px;padding:4px 8px}
+  .libProps{font-size:10px;margin:3px 0}
+  .libBar{bottom:5px;padding:1px}
+  .libBar button{min-height:25px;font-size:11px;padding-inline:5px}
+  .libFilters{margin-top:5px;font-size:12px}
+  .libCount{margin:0}
+  .libGrid{grid-template-columns:repeat(auto-fill,minmax(126px,1fr))}
+}
+.paintBadge{display:flex;gap:11px;align-items:center;margin:12px 0;padding:9px;background:#f1efe4;border-radius:8px}
+.paintBadge img,.paintThumb{width:88px;border-radius:5px}
+.paintBadge div{min-width:0}
+.paintBadge b,.paintBadge small{display:block}
+.paintBadge .link{font-size:12px;margin:4px 9px 0 0;padding:2px 0}
+.paintLine{display:grid;grid-template-columns:18px 80px minmax(0,1fr);align-items:center;gap:10px;border-top:1px solid var(--line);padding:9px 0}
+.paintLine .paintThumb{width:80px;background:var(--paper2);overflow:hidden;line-height:1.4;min-height:52px;color:var(--muted);font-size:12px}
+.paintThumb img{display:block;width:100%}
+.paintLine b{font-size:13px;font-weight:550;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.paintLine div div{font-size:13px;color:var(--muted)}
+.paintLine select{width:100%;font-size:13px;padding:4px 6px;min-height:30px;margin-top:3px}
+#choices .design:has(.libSelected){pointer-events:auto}
+.startLinks .start small{font-size:12px}
+@media(max-height:710px){.titleMain:has(.start:nth-child(6)){gap:14px}.titleMain:has(.start:nth-child(6)) .start{min-height:35px;padding-block:6px}}

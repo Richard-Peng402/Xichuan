@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-15",
+  "blender": "4.5.17 LTS",
+  "artifacts": {
+    "栖川-全模型优化版.zip": {
+      "bytes": 51905475,
+      "sha256": "06f577c89cad0189c6c997872728d2ea2e6d0bd7ae7a7a2f6ef3e977c8d2032d"
+    },
+    "index.html": {
+      "bytes": 48192263,
+      "sha256": "b5c1cf9a2d5994fcc817abcd975a305862e5cb17a6794b6fb3bf1a2398316531"
+    },
+    "gallery.html": {
+      "bytes": 3895905,
+      "sha256": "ee1ed51f7d777396e4c42a80c2c9811377ac95d9d27e73527166ff5cb1560aca"
+    },
+    "src/baked/atlas.mjs": {
+      "bytes": 16362637,
+      "sha256": "e88b8ec7b6490bc36562839d59cb82e14aa4e8e097912b217211e2002e3af03c"
+    },
+    "benchmarks/澄浦-三十万人.qichuan.json.gz": {
+      "bytes": 16959804,
+      "sha256": "4cf776d618e84b7b43a703a16e0b0b0207d657a3ea712ada317ee3b61144e550"
+    }
+  },
+  "collection": {
+    "parcels": 1437,
+    "sets": 3124,
+    "unique": 3317,
+    "names": 13302,
+    "vertices": 84435968,
+    "triangles": 56709148,
+    "volumes": 1931882,
+    "bytes": 3168357328
+  },
+  "compared": {
+    "unchangedBakeRecords": 2762,
+    "newRecords": 555
+  },
+  "bake": {
+    "parcels": 1437,
+    "meshes": 3317,
+    "input": 56709148,
+    "hidden": 5879864,
+    "degenerate": 0,
+    "vertices": 84435968,
+    "used": 76493128,
+    "shaded": 56437072,
+    "raw": 83582837,
+    "packed": 12129896,
+    "baselinePacked": 14085092,
+    "smaller": 3204,
+    "bins": {
+      "roads": {
+        "meshes": 814,
+        "input": 8446465,
+        "hidden": 378265,
+        "vertices": 16172149,
+        "used": 15619294
+      },
+      "terrain": {
+        "meshes": 13,
+        "input": 13345376,
+        "hidden": 0,
+        "vertices": 6690596,
+        "used": 6690596
+      },
+      "water": {
+        "meshes": 4,
+        "input": 930496,
+        "hidden": 614582,
+        "vertices": 468048,
+        "used": 166634
+      },
+      "cars": {
+        "meshes": 13,
+        "input": 47348,
+        "hidden": 6172,
+        "vertices": 68964,
+        "used": 62112
+      },
+      "wild": {
+        "meshes": 21,
+        "input": 3428,
+        "hidden": 0,
+        "vertices": 6996,
+        "used": 6996
+      },
+      "buildings": {
+        "meshes": 2361,
+        "input": 33741225,
+        "hidden": 4872422,
+        "vertices": 60625861,
+        "used": 53556555
+      },
+      "plants": {
+        "meshes": 12,
+        "input": 5376,
+        "hidden": 0,
+        "vertices": 3312,
+        "used": 3312
+      },
+      "public": {
+        "meshes": 66,
+        "input": 187712,
+        "hidden": 8347,
+        "vertices": 397242,
+        "used": 384955
+      },
+      "pond": {
+        "meshes": 6,
+        "input": 246,
+        "hidden": 0,
+        "vertices": 492,
+        "used": 492
+      },
+      "stock": {
+        "meshes": 6,
+        "input": 1212,
+        "hidden": 76,
+        "vertices": 1660,
+        "used": 1534
+      },
+      "glass": {
+        "meshes": 1,
+        "input": 264,
+        "hidden": 0,
+        "vertices": 648,
+        "used": 648
+      }
+    }
+  },
+  "refreshedScenes": [
+    "delta",
+    "fjord",
+    "bay",
+    "south",
+    "guanlan",
+    "port",
+    "assembly",
+    "tingzhou",
+    "xipu",
+    "changqing",
+    "chengpu",
+    "qinglu"
+  ],
+  "glb": [
+    "Khronos glTF Validator 2.0.0-dev.3.10 {",
+    "  files: 72,",
+    "  errors: 0,",
+    "  warnings: 0,",
+    "  infos: 0,",
+    "  meshes: 1112,",
+    "  signs: 129,",
+    "  foliage: 179,",
+    "  shapes: 330",
+    "}"
+  ],
+  "blenderReopen": [
+    "OK architecture meshes 215 foliage 3 instances 0 tested hands 0 signs 61",
+    "OK assembly meshes 148 foliage 3 instances 39203 tested hands 0 signs 155",
+    "OK bay meshes 44 foliage 3 instances 14846 tested hands 0 signs 0",
+    "OK changqing meshes 88 foliage 3 instances 14645 tested hands 0 signs 30",
+    "OK chengpu meshes 233 foliage 3 instances 37353 tested hands 0 signs 548",
+    "OK components meshes 28 foliage 0 instances 0 tested hands 0 signs 0",
+    "OK delta meshes 30 foliage 3 instances 40262 tested hands 0 signs 0",
+    "OK fjord meshes 46 foliage 3 instances 16934 tested hands 0 signs 0",
+    "OK geology meshes 9 foliage 0 instances 0 tested hands 0 signs 0",
+    "OK guanlan meshes 93 foliage 3 instances 16577 tested hands 0 signs 53",
+    "OK hall meshes 17 foliage 3 instances 0 tested hands 8 signs 0",
+    "OK infrastructure meshes 94 foliage 3 instances 0 tested hands 0 signs 111",
+    "OK nature meshes 44 foliage 3 instances 0 tested hands 0 signs 0",
+    "OK port meshes 81 foliage 3 instances 39662 tested hands 0 signs 54",
+    "OK qinglu meshes 141 foliage 3 instances 39203 tested hands 0 signs 105",
+    "OK riverside meshes 70 foliage 3 instances 9114 tested hands 0 signs 0",
+    "OK south meshes 181 foliage 3 instances 38246 tested hands 0 signs 169",
+    "OK tingzhou meshes 79 foliage 3 instances 39895 tested hands 0 signs 45",
+    "OK xipu meshes 78 foliage 3 instances 39895 tested hands 0 signs 45",
+    "OK 应急设施 meshes 11 foliage 0 instances 0 tested hands 0 signs 0",
+    "OK 01-中式.blend assets 60 meshes 229",
+    "OK 02-欧式.blend assets 60 meshes 218",
+    "OK 03-复古.blend assets 60 meshes 219",
+    "OK 04-哥特.blend assets 60 meshes 218",
+    "OK 05-日式.blend assets 60 meshes 230"
+  ],
+  "coverage": [
+    "----- tests/model-coverage.mjs",
+    "✓ construction states 400",
+    "✓ standard building states 2508",
+    "✓ themed building states through 中60 3552",
+    "✓ themed building states through 欧60 6996",
+    "✓ themed building states through 复60 10428",
+    "✓ themed building states through 哥60 13872",
+    "✓ themed building states through 日60 17424",
+    "✓ runtime model coverage {",
+    "  completed: 19932,",
+    "  standard: 2508,",
+    "  themed: 17424,",
+    "  construction: 400,",
+    "  collectorVariants: 1437,",
+    "  meshes: 2389,",
+    "  referencesByLayer: { buildings: 20332, public: 19932, plants: 4776, glass: 12 }",
+    "}"
+  ],
+  "geometryAndSimulation": [
+    "----- tests/bake.mjs",
+    "Matched raw corner positions, normals, lamps and clock hands {",
+    "  meshes: 3317,",
+    "  parcels: 1437,",
+    "  before: 56709148,",
+    "  after: 50829284,",
+    "  corners: 152487852,",
+    "  narrow: 53,",
+    "  arms: 1422,",
+    "  lenses: 2169",
+    "}",
+    "----- tests/density.mjs",
+    "✓ 1,600 lots, per-cell LOD, project picking, lamp poses, signs, pan and zoom { high: 25, triangles: 834083 }",
+    "----- tests/plaques.mjs",
+    "Road names, shop fronts and both directions of bus lines passed 169 105 101",
+    "----- tests/landscape.mjs",
+    "Ground contact and water survey passed { placements: 188855, banks: 99399, slopes: 37866, triangles: 192563 }",
+    "----- tests/scene.mjs",
+    "Passed clearance and surface continuity on 19 sections at 1678 sample points.",
+    "Passed: terrain, 48 buildings, 8 groups, 125 building variants, 3 terrain presets, 12 reference exports and 2 current editions.",
+    "----- tests/transport-models.mjs",
+    "✓ 25 vehicle load combinations, padded bays, headroom, gauge and overhead wire",
+    "✓ 西汀渡 highest ramp intrusion -0.501 minimum keel gap 0.189",
+    "✓ 双岸高架线 31874 triangles near, 6112 far, 5 piers",
+    "✓ 云岭渡 highest ramp intrusion -0.545 minimum keel gap 5.345",
+    "✓ 山谷高架线 34330 triangles near, 6772 far, 7 piers",
+    "✓ 环湾高架线 45736 triangles near, 9228 far, 14 piers",
+    "----- tests/sim/signals.mjs",
+    "✓ budget vote, live fares, phase split, signal ranking and Blender lens updates",
+    "✓ last public stall, in-flight save, real walk, city and household settlement, release",
+    "✓ red light holds a real car at the stop line, rejects corrupted reservations",
+    "----- tests/sim/response.mjs",
+    "✓ drills and calls, local votes, conversion, staffing, dispatch fees, hospital admission, fire loss, theft and replay",
+    "----- tests/sim/metro.mjs",
+    "✓ 三张地图均可选站，允许斜向下穿地块，拒绝重复隧道，施工与竣工各两座站口",
+    "✓ 真实候车人群按封路、停电、停运状态改乘或中断，读档后票款与结果一致",
+    "✓ 市议会批准施工，居民购票，满载顺延，候车存档续跑，渡线关闭不运货，断电停运后恢复",
+    "✓ 同站换乘跨越三个不相连街区，两段分别计费"
+  ],
+  "packagedGameplay": [
+    "✓ three new scenarios, education, credit, society, dispatch, departments, annual budget, public opinion, old city activation",
+    "✓ outer boundary, interchange, curve, metro, traffic light, parking and voting",
+    "All gameplay checks passed · 32 screens"
+  ],
+  "packagedCity": [
+    {
+      "stage": "start",
+      "expected": 300000,
+      "skip": false,
+      "bytes": 16959804,
+      "chromium": "159.0.8154.59"
+    },
+    {
+      "stage": "import",
+      "name": "澄浦·规模测试",
+      "population": 300000,
+      "date": "2028.01.01",
+      "time": "07:00",
+      "ms": 3810,
+      "intervals": 146,
+      "medianMs": 16.7,
+      "p95Ms": 50,
+      "worstMs": 366.7,
+      "longTasks": 9,
+      "longestTaskMs": 363
+    },
+    {
+      "stage": "close"
+    },
+    {
+      "stage": "drag",
+      "ms": 628,
+      "intervals": 37,
+      "medianMs": 16.7,
+      "p95Ms": 16.7,
+      "worstMs": 16.8,
+      "longTasks": 0,
+      "longestTaskMs": 0
+    },
+    {
+      "stage": "advance",
+      "name": "澄浦·规模测试",
+      "population": 300000,
+      "date": "2028.01.01",
+      "time": "08:00",
+      "ms": 8657,
+      "intervals": 495,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "worstMs": 183.3,
+      "longTasks": 4,
+      "longestTaskMs": 186
+    },
+    {
+      "stage": "save",
+      "name": "澄浦·规模测试",
+      "population": 300000,
+      "date": "2028.01.01",
+      "time": "08:00",
+      "ms": 6058,
+      "intervals": 334,
+      "medianMs": 16.7,
+      "p95Ms": 16.7,
+      "worstMs": 500,
+      "longTasks": 1,
+      "longestTaskMs": 520
+    },
+    {
+      "stage": "branch",
+      "branch": "澄浦市政存档 08:00\n澄浦·规模测试 · 2028-01-01 · 300,000 人\n28.3 MB"
+    },
+    {
+      "stage": "reload",
+      "name": "澄浦·规模测试",
+      "population": 300000,
+      "date": "2028.01.01",
+      "time": "08:00",
+      "ms": 5252,
+      "intervals": 219,
+      "medianMs": 16.7,
+      "p95Ms": 49.9,
+      "worstMs": 316.7,
+      "longTasks": 8,
+      "longestTaskMs": 315
+    },
+    {
+      "stage": "passed",
+      "name": "澄浦·规模测试",
+      "population": 300000,
+      "date": "2028.01.01",
+      "time": "08:00",
+      "advanced": true
+    }
+  ]
+}

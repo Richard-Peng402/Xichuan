@@ -1,0 +1,958 @@
+[
+  {
+    "name": "riverside",
+    "title": "滨水街区",
+    "bytes": 43461776,
+    "meshes": 46,
+    "placements": 9532,
+    "uniqueTriangles": 926758,
+    "triangles": 2605280,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-roads",
+    "title": "滨水街区道路",
+    "bytes": 4453276,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 72236,
+    "triangles": 72236,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-hall",
+    "title": "滨水街区 · 市政厅",
+    "bytes": 2414532,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 35941,
+    "triangles": 35941,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-shop",
+    "title": "滨水街区 · 沿街商铺",
+    "bytes": 857044,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 14117,
+    "triangles": 14117,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-villa",
+    "title": "滨水街区 · 庭院住宅",
+    "bytes": 558216,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 9406,
+    "triangles": 9406,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-office",
+    "title": "滨水街区 · 写字楼",
+    "bytes": 869876,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 15784,
+    "triangles": 15784,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-residence",
+    "title": "滨水街区 · 出租公寓",
+    "bytes": 748700,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 13007,
+    "triangles": 13007,
+    "group": "gallery"
+  },
+  {
+    "name": "gallery-factory",
+    "title": "滨水街区 · 制造工厂",
+    "bytes": 1119652,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 22613,
+    "triangles": 22613,
+    "group": "gallery"
+  },
+  {
+    "name": "station",
+    "title": "公交换乘站",
+    "bytes": 724312,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 12546,
+    "triangles": 13546,
+    "group": "civic",
+    "type": "station"
+  },
+  {
+    "name": "station-plus",
+    "title": "公交换乘站 · 扩建",
+    "bytes": 1039104,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 17894,
+    "triangles": 18894,
+    "group": "civic",
+    "type": "station",
+    "upgrade": true
+  },
+  {
+    "name": "depot",
+    "title": "城际货站",
+    "bytes": 1032384,
+    "meshes": 4,
+    "placements": 5,
+    "uniqueTriangles": 16800,
+    "triangles": 17800,
+    "signs": 4,
+    "group": "civic",
+    "type": "depot"
+  },
+  {
+    "name": "depot-plus",
+    "title": "城际货站 · 扩建",
+    "bytes": 1455344,
+    "meshes": 5,
+    "placements": 6,
+    "uniqueTriangles": 23322,
+    "triangles": 24322,
+    "signs": 7,
+    "group": "civic",
+    "type": "depot",
+    "upgrade": true
+  },
+  {
+    "name": "water",
+    "title": "净水站",
+    "bytes": 910720,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 16365,
+    "triangles": 17365,
+    "group": "civic",
+    "type": "water"
+  },
+  {
+    "name": "water-plus",
+    "title": "净水站 · 扩建",
+    "bytes": 1005876,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 18969,
+    "triangles": 19969,
+    "group": "civic",
+    "type": "water",
+    "upgrade": true
+  },
+  {
+    "name": "power",
+    "title": "配电所",
+    "bytes": 736364,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 12586,
+    "triangles": 13586,
+    "group": "civic",
+    "type": "power"
+  },
+  {
+    "name": "power-plus",
+    "title": "配电所 · 扩建",
+    "bytes": 781732,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 13566,
+    "triangles": 14566,
+    "group": "civic",
+    "type": "power",
+    "upgrade": true
+  },
+  {
+    "name": "hall",
+    "title": "市政厅",
+    "bytes": 2775552,
+    "meshes": 5,
+    "placements": 30,
+    "uniqueTriangles": 42451,
+    "triangles": 67451,
+    "group": "civic",
+    "type": "hall"
+  },
+  {
+    "name": "hall-plus",
+    "title": "市政厅 · 广场议事廊",
+    "bytes": 3962668,
+    "meshes": 6,
+    "placements": 25,
+    "uniqueTriangles": 58404,
+    "triangles": 77404,
+    "signs": 50,
+    "group": "civic",
+    "type": "hall",
+    "upgrade": true
+  },
+  {
+    "name": "care",
+    "title": "托育园",
+    "bytes": 1225736,
+    "meshes": 5,
+    "placements": 10,
+    "uniqueTriangles": 20755,
+    "triangles": 25755,
+    "group": "civic",
+    "type": "care"
+  },
+  {
+    "name": "care-plus",
+    "title": "托育园 · 扩建",
+    "bytes": 1312476,
+    "meshes": 5,
+    "placements": 10,
+    "uniqueTriangles": 22158,
+    "triangles": 27158,
+    "group": "civic",
+    "type": "care",
+    "upgrade": true
+  },
+  {
+    "name": "school",
+    "title": "社区学校",
+    "bytes": 1693356,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 28579,
+    "triangles": 34579,
+    "group": "civic",
+    "type": "school"
+  },
+  {
+    "name": "school-plus",
+    "title": "社区学校 · 扩建",
+    "bytes": 1949492,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 32785,
+    "triangles": 38785,
+    "group": "civic",
+    "type": "school",
+    "upgrade": true
+  },
+  {
+    "name": "clinic",
+    "title": "社区诊所",
+    "bytes": 506964,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 9459,
+    "triangles": 10459,
+    "group": "civic",
+    "type": "clinic"
+  },
+  {
+    "name": "clinic-plus",
+    "title": "社区诊所 · 扩建",
+    "bytes": 581744,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 10749,
+    "triangles": 11749,
+    "group": "civic",
+    "type": "clinic",
+    "upgrade": true
+  },
+  {
+    "name": "safety",
+    "title": "社区警务站",
+    "bytes": 446668,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 7550,
+    "triangles": 8550,
+    "group": "civic",
+    "type": "safety"
+  },
+  {
+    "name": "recycle",
+    "title": "资源回收中心",
+    "bytes": 821284,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 14071,
+    "triangles": 15071,
+    "group": "civic",
+    "type": "recycle"
+  },
+  {
+    "name": "recycle-plus",
+    "title": "资源回收中心 · 扩建",
+    "bytes": 849380,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 14814,
+    "triangles": 15814,
+    "group": "civic",
+    "type": "recycle",
+    "upgrade": true
+  },
+  {
+    "name": "basin",
+    "title": "调蓄泵站",
+    "bytes": 1234448,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 21211,
+    "triangles": 22211,
+    "group": "civic",
+    "type": "basin"
+  },
+  {
+    "name": "basin-plus",
+    "title": "调蓄泵站 · 扩建",
+    "bytes": 1321340,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 23157,
+    "triangles": 24157,
+    "group": "civic",
+    "type": "basin",
+    "upgrade": true
+  },
+  {
+    "name": "park",
+    "title": "街心花园",
+    "bytes": 502860,
+    "meshes": 7,
+    "placements": 14,
+    "uniqueTriangles": 9456,
+    "triangles": 16456,
+    "group": "civic",
+    "type": "park"
+  },
+  {
+    "name": "park-plus",
+    "title": "街心花园 · 扩建",
+    "bytes": 553880,
+    "meshes": 7,
+    "placements": 14,
+    "uniqueTriangles": 10304,
+    "triangles": 17304,
+    "group": "civic",
+    "type": "park",
+    "upgrade": true
+  },
+  {
+    "name": "residence-0",
+    "title": "临江阳台",
+    "bytes": 1012100,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 17529,
+    "triangles": 23529,
+    "group": "market",
+    "type": "residence",
+    "style": 0,
+    "skin": 0,
+    "floors": 9
+  },
+  {
+    "name": "residence-1",
+    "title": "花园退台",
+    "bytes": 1638508,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 28896,
+    "triangles": 34896,
+    "group": "market",
+    "type": "residence",
+    "style": 1,
+    "skin": 4,
+    "floors": 12
+  },
+  {
+    "name": "residence-2",
+    "title": "砖拱公寓",
+    "bytes": 1223144,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 21064,
+    "triangles": 27064,
+    "group": "market",
+    "type": "residence",
+    "style": 2,
+    "skin": 2,
+    "floors": 6
+  },
+  {
+    "name": "villa-0",
+    "title": "庭院洋房",
+    "bytes": 809748,
+    "meshes": 4,
+    "placements": 4,
+    "uniqueTriangles": 13498,
+    "triangles": 13498,
+    "group": "market",
+    "type": "villa",
+    "style": 0,
+    "skin": 0,
+    "floors": 2
+  },
+  {
+    "name": "villa-1",
+    "title": "山墙小筑",
+    "bytes": 690532,
+    "meshes": 4,
+    "placements": 4,
+    "uniqueTriangles": 11520,
+    "triangles": 11520,
+    "group": "market",
+    "type": "villa",
+    "style": 1,
+    "skin": 4,
+    "floors": 2
+  },
+  {
+    "name": "villa-2",
+    "title": "屋顶花园",
+    "bytes": 669264,
+    "meshes": 4,
+    "placements": 4,
+    "uniqueTriangles": 11326,
+    "triangles": 11326,
+    "group": "market",
+    "type": "villa",
+    "style": 2,
+    "skin": 2,
+    "floors": 3
+  },
+  {
+    "name": "shop-0",
+    "title": "坡顶商铺",
+    "bytes": 968512,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 16156,
+    "triangles": 17156,
+    "group": "market",
+    "type": "shop",
+    "style": 0,
+    "skin": 0,
+    "floors": 3
+  },
+  {
+    "name": "shop-1",
+    "title": "沿街骑楼",
+    "bytes": 784336,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 13481,
+    "triangles": 14481,
+    "group": "market",
+    "type": "shop",
+    "style": 1,
+    "skin": 4,
+    "floors": 4
+  },
+  {
+    "name": "shop-2",
+    "title": "天窗市集",
+    "bytes": 442256,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 7750,
+    "triangles": 8750,
+    "group": "market",
+    "type": "shop",
+    "style": 2,
+    "skin": 2,
+    "floors": 2
+  },
+  {
+    "name": "shop-empty",
+    "title": "待租铺面",
+    "bytes": 793948,
+    "meshes": 3,
+    "placements": 4,
+    "uniqueTriangles": 13380,
+    "triangles": 14380,
+    "group": "market",
+    "type": "shop",
+    "style": 1,
+    "skin": 4,
+    "floors": 4,
+    "vacant": true
+  },
+  {
+    "name": "office-0",
+    "title": "玻璃塔楼",
+    "bytes": 1207832,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 21454,
+    "triangles": 27454,
+    "group": "market",
+    "type": "office",
+    "style": 0,
+    "skin": 0,
+    "floors": 16
+  },
+  {
+    "name": "office-1",
+    "title": "钟楼商厦",
+    "bytes": 1994852,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 35098,
+    "triangles": 41098,
+    "group": "market",
+    "type": "office",
+    "style": 1,
+    "skin": 4,
+    "floors": 12
+  },
+  {
+    "name": "office-2",
+    "title": "空中庭园",
+    "bytes": 1827964,
+    "meshes": 4,
+    "placements": 10,
+    "uniqueTriangles": 31092,
+    "triangles": 37092,
+    "group": "market",
+    "type": "office",
+    "style": 2,
+    "skin": 2,
+    "floors": 22
+  },
+  {
+    "name": "factory-steel",
+    "title": "钢铁 · 钢材",
+    "bytes": 1484260,
+    "meshes": 5,
+    "placements": 16,
+    "uniqueTriangles": 27678,
+    "triangles": 32078,
+    "group": "industry",
+    "type": "factory",
+    "sector": "steel"
+  },
+  {
+    "name": "factory-auto",
+    "title": "汽车 · 整车",
+    "bytes": 1782980,
+    "meshes": 9,
+    "placements": 19,
+    "uniqueTriangles": 32526,
+    "triangles": 37882,
+    "group": "industry",
+    "type": "factory",
+    "sector": "auto"
+  },
+  {
+    "name": "factory-farm",
+    "title": "农业 · 农产",
+    "bytes": 2182928,
+    "meshes": 6,
+    "placements": 17,
+    "uniqueTriangles": 44387,
+    "triangles": 49027,
+    "group": "industry",
+    "type": "factory",
+    "sector": "farm"
+  },
+  {
+    "name": "factory-food",
+    "title": "食品 · 食品",
+    "bytes": 1837124,
+    "meshes": 5,
+    "placements": 20,
+    "uniqueTriangles": 33426,
+    "triangles": 37506,
+    "group": "industry",
+    "type": "factory",
+    "sector": "food"
+  },
+  {
+    "name": "factory-electronics",
+    "title": "电子 · 电子件",
+    "bytes": 2538996,
+    "meshes": 5,
+    "placements": 14,
+    "uniqueTriangles": 42802,
+    "triangles": 45562,
+    "group": "industry",
+    "type": "factory",
+    "sector": "electronics"
+  },
+  {
+    "name": "factory-machinery",
+    "title": "机械 · 机械",
+    "bytes": 1211204,
+    "meshes": 5,
+    "placements": 12,
+    "uniqueTriangles": 24095,
+    "triangles": 26415,
+    "group": "industry",
+    "type": "factory",
+    "sector": "machinery"
+  },
+  {
+    "name": "delta",
+    "title": "江心洲原",
+    "bytes": 42386140,
+    "meshes": 14,
+    "placements": 40264,
+    "uniqueTriangles": 1246486,
+    "triangles": 6355772,
+    "group": "landscape",
+    "eye": [
+      355,
+      521,
+      623
+    ],
+    "target": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "name": "fjord",
+    "title": "云岭峡湾",
+    "bytes": 36347216,
+    "meshes": 22,
+    "placements": 16936,
+    "uniqueTriangles": 1230494,
+    "triangles": 3551132,
+    "group": "landscape",
+    "eye": [
+      329,
+      405,
+      642
+    ],
+    "target": [
+      -24,
+      36,
+      -41
+    ]
+  },
+  {
+    "name": "bay",
+    "title": "青岬海湾",
+    "bytes": 38829580,
+    "meshes": 21,
+    "placements": 14848,
+    "uniqueTriangles": 1339992,
+    "triangles": 3188054,
+    "group": "landscape",
+    "eye": [
+      408,
+      485,
+      715
+    ],
+    "target": [
+      9,
+      5,
+      17
+    ]
+  },
+  {
+    "name": "south",
+    "title": "南洲 · 华亭大桥与南城",
+    "bytes": 115366540,
+    "meshes": 153,
+    "placements": 38875,
+    "uniqueTriangles": 2492935,
+    "triangles": 8027309,
+    "signs": 169,
+    "group": "city",
+    "map": "delta",
+    "at": 4752540
+  },
+  {
+    "name": "guanlan",
+    "title": "观澜 · 渡口的早班车",
+    "bytes": 46595144,
+    "meshes": 60,
+    "placements": 16686,
+    "uniqueTriangles": 1403003,
+    "triangles": 3788011,
+    "signs": 53,
+    "group": "city",
+    "map": "fjord",
+    "at": 520245
+  },
+  {
+    "name": "port",
+    "title": "双岸港 · 洲上货站",
+    "bytes": 56070548,
+    "meshes": 56,
+    "placements": 39779,
+    "uniqueTriangles": 1485282,
+    "triangles": 6639358,
+    "signs": 54,
+    "group": "city",
+    "map": "delta",
+    "at": 663942
+  },
+  {
+    "name": "assembly",
+    "title": "青麓 · 广场议事廊 · 晚间散会",
+    "bytes": 82716852,
+    "meshes": 120,
+    "placements": 39632,
+    "uniqueTriangles": 1929849,
+    "triangles": 7344589,
+    "signs": 155,
+    "group": "city",
+    "map": "delta",
+    "at": 2426200
+  },
+  {
+    "name": "tingzhou",
+    "title": "汀州 · 交地与交房",
+    "bytes": 54406200,
+    "meshes": 54,
+    "placements": 40018,
+    "uniqueTriangles": 1454805,
+    "triangles": 6631545,
+    "signs": 45,
+    "group": "city",
+    "map": "delta",
+    "at": 490250
+  },
+  {
+    "name": "xipu",
+    "title": "汀州 · 交地三周后",
+    "bytes": 54049348,
+    "meshes": 53,
+    "placements": 40016,
+    "uniqueTriangles": 1448586,
+    "triangles": 6624246,
+    "signs": 45,
+    "group": "city",
+    "map": "delta",
+    "at": 568010
+  },
+  {
+    "name": "changqing",
+    "title": "常青 · 青岬海湾聚落",
+    "bytes": 48888940,
+    "meshes": 56,
+    "placements": 14751,
+    "uniqueTriangles": 1511354,
+    "triangles": 3408398,
+    "signs": 30,
+    "group": "city",
+    "map": "bay",
+    "at": 7773680
+  },
+  {
+    "name": "chengpu",
+    "title": "澄浦 · 两岸早高峰",
+    "bytes": 132501756,
+    "meshes": 205,
+    "placements": 39688,
+    "uniqueTriangles": 2729333,
+    "triangles": 12278374,
+    "signs": 548,
+    "group": "city",
+    "map": "delta",
+    "at": 130050
+  },
+  {
+    "name": "qinglu",
+    "title": "青麓 · 双岸城区",
+    "bytes": 81383200,
+    "meshes": 113,
+    "placements": 39628,
+    "uniqueTriangles": 1912336,
+    "triangles": 7332416,
+    "signs": 105,
+    "group": "city",
+    "map": "delta",
+    "at": 2392395
+  },
+  {
+    "name": "network",
+    "title": "青麓路网与三种跨河通道",
+    "bytes": 9090372,
+    "meshes": 27,
+    "placements": 28,
+    "uniqueTriangles": 144636,
+    "triangles": 153081,
+    "signs": 95,
+    "group": "transport"
+  },
+  {
+    "name": "bridge",
+    "title": "栖川大桥",
+    "bytes": 830620,
+    "meshes": 1,
+    "placements": 1,
+    "uniqueTriangles": 14996,
+    "triangles": 14996,
+    "group": "transport"
+  },
+  {
+    "name": "rail",
+    "title": "双岸高架线",
+    "bytes": 1985316,
+    "meshes": 2,
+    "placements": 2,
+    "uniqueTriangles": 35028,
+    "triangles": 35028,
+    "group": "transport"
+  },
+  {
+    "name": "ferry",
+    "title": "西汀渡",
+    "bytes": 1116872,
+    "meshes": 2,
+    "placements": 3,
+    "uniqueTriangles": 20741,
+    "triangles": 29186,
+    "group": "transport"
+  },
+  {
+    "name": "fleet",
+    "title": "公共交通、私家车与货物运输",
+    "bytes": 1887400,
+    "meshes": 17,
+    "placements": 17,
+    "uniqueTriangles": 33881,
+    "triangles": 33881,
+    "group": "transport",
+    "vehicles": [
+      [
+        "car",
+        0
+      ],
+      [
+        "car",
+        1
+      ],
+      [
+        "car",
+        2
+      ],
+      [
+        "car",
+        3
+      ],
+      [
+        "car",
+        4
+      ],
+      [
+        "car",
+        5
+      ],
+      [
+        "coach",
+        0
+      ],
+      [
+        "taxi",
+        0
+      ],
+      [
+        "bus",
+        0
+      ],
+      [
+        "truck",
+        0
+      ],
+      [
+        "liner",
+        0
+      ],
+      [
+        "ferry",
+        0
+      ],
+      [
+        "rail",
+        0
+      ],
+      [
+        "railCargo",
+        0
+      ],
+      [
+        "railCargo",
+        1
+      ],
+      [
+        "railCargo",
+        2
+      ],
+      [
+        "railCargo",
+        3
+      ]
+    ]
+  },
+  {
+    "name": "sites",
+    "title": "地基、结构与封顶",
+    "bytes": 1044760,
+    "meshes": 9,
+    "placements": 9,
+    "uniqueTriangles": 20619,
+    "triangles": 20619,
+    "group": "works"
+  },
+  {
+    "name": "road",
+    "title": "街道 · 常规通行",
+    "bytes": 896808,
+    "meshes": 8,
+    "placements": 21,
+    "uniqueTriangles": 14042,
+    "triangles": 28082,
+    "signs": 8,
+    "group": "transport",
+    "type": "road",
+    "priority": false
+  },
+  {
+    "name": "avenue",
+    "title": "主干道 · 公交优先",
+    "bytes": 948092,
+    "meshes": 9,
+    "placements": 21,
+    "uniqueTriangles": 15214,
+    "triangles": 28174,
+    "signs": 8,
+    "group": "transport",
+    "type": "avenue",
+    "priority": true
+  },
+  {
+    "name": "civil-works",
+    "title": "园林绿化与调蓄泵站施工",
+    "bytes": 998456,
+    "meshes": 8,
+    "placements": 8,
+    "uniqueTriangles": 20130,
+    "triangles": 20130,
+    "group": "works"
+  },
+  {
+    "name": "works",
+    "title": "修路与架桥",
+    "bytes": 974200,
+    "meshes": 4,
+    "placements": 4,
+    "uniqueTriangles": 19438,
+    "triangles": 19438,
+    "group": "works"
+  }
+]

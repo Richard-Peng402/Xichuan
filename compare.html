@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栖川 · 建模前后对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#142b2e;color:#f8faf3;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}
+main{width:min(96vw,calc((100dvh - 142px)*1.6),1650px);margin:0 auto}header,footer,nav,div{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:12px}header{padding:20px 0 16px}footer{padding:16px 0 24px;font-size:13px;color:#c5d6d0}
+h1{font-size:20px;letter-spacing:.06em;margin:0;font-weight:600}nav{gap:4px;border-radius:14px;background:#ffffff12;padding:4px}
+button,a{font:inherit;font-size:14px;line-height:1.5;cursor:pointer;color:inherit;text-decoration:none}button{padding:8px 15px;border:0;background:transparent;border-radius:10px}
+button[aria-pressed=true]{background:#e8f2ea;color:#143733}button:hover{box-shadow:0 0 0 1px #9ecabb}a{color:#c5e5da}
+figure{position:relative;aspect-ratio:1.6;margin:0;overflow:hidden;border-radius:15px;background:#1a373d;--cut:44%}
+img,figure input{width:100%;height:100%;position:absolute;inset:0;display:block}#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+figure input{margin:0;opacity:0;cursor:ew-resize;z-index:5;touch-action:pan-y}
+figure:focus-within{outline:2px solid #ffe6ab;outline-offset:2px}span{position:absolute;top:16px;font-size:13px;background:#143036de;border-radius:8px;padding:8px 14px}
+.left{left:16px}.right{right:16px}figure div{position:absolute;top:0;bottom:0;width:2px;left:var(--cut);background:#fff;justify-content:center;box-shadow:0 0 6px #0006}
+b{flex:none;border-radius:50%;color:#163234;background:white;width:42px;line-height:42px;font-size:20px;text-align:center;box-shadow:0 2px 14px #0005}
+@media(max-width:800px),(max-height:460px){main{width:95vw}header,footer{flex-wrap:wrap}h1{font-size:17px}button{font-size:13px;padding:6px 10px}footer{font-size:12px}span{top:7px;font-size:11px;padding:6px 8px}.left{left:7px}.right{right:7px}b{width:32px;line-height:32px}}
+</style>
+<main>
+<header><h1>栖川 · 建模前后对照</h1><nav aria-label="比较视角"></nav></header>
+<figure><img id="after" src="previews/shops.png" alt="第二版"><img id="before" src="previews/v1/shops.png" alt="第一版"><div><b>↔</b></div>
+<span class="left">第一版</span><span class="right">第二版</span>
+<input aria-label="左右拖动查看两版模型" type="range" value="44" min="0" max="100" step="0.1"></figure>
+<footer>左右拖动分界线，对比同机位的 Three.js 实际画面。<a href="index.html">进入三维街区　↗</a><a href="index.html#maps">选择开局地形　↗</a></footer>
+</main>
+<script>
+const range=document.querySelector('input'),frame=document.querySelector('figure'),nav=document.querySelector('nav')
+range.oninput=()=>frame.style.setProperty('--cut',range.value+'%')
+for(const [id,name] of Object.entries({shops:'沿街商铺',hall:'议事厅',bridge:'跨江桥',riverside:'街区全景'})){
+ const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',String(id==='shops'))
+ b.onclick=()=>{
+   document.getElementById('after').src='previews/'+id+'.png'
+   document.getElementById('before').src='previews/v1/'+id+'.png'
+   for(const el of nav.children)el.setAttribute('aria-pressed',String(el===b))
+ }
+ nav.append(b)
+}
+</script>
+</html>

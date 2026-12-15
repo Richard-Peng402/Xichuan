@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>栖川 · 滨江街区与开局地形</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;color:#233a40;--paper:rgba(250,251,245,.95);--line:#dae0dc;--ink:#193e41;--accent:#df613d}
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#c7e0e7}
+canvas{display:block;touch-action:none;outline:none}
+button{cursor:pointer;border:0;background:transparent;font:inherit;color:inherit;display:inline-flex;justify-content:center;align-items:center;gap:7px;text-align:center;white-space:nowrap;line-height:1;transition:background .18s ease,color .18s ease}
+button:hover{background:#e5ece6}button:focus-visible,input:focus-visible{outline:3px solid #df7e52;outline-offset:-2px} button[aria-pressed=true]{background:var(--ink);color:white}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.floating{position:fixed;background:var(--paper);border:1px solid #fff9;box-shadow:0 3px 20px #0f22262b;border-radius:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{top:22px;left:24px;display:flex;align-items:center;gap:13px;padding:13px 18px 13px 14px}
+.logo{background:var(--ink);border-radius:11px;color:#f3ebd6;width:46px;height:46px;padding:5px}
+h1{font-size:19px;letter-spacing:1.5px;margin:0 0 5px;font-weight:650}
+.eyebrow{display:flex;align-items:center;gap:7px;font-size:10px;letter-spacing:1.7px;color:#64767a;font-weight:550}
+.eyebrow:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.toolbar{right:24px;top:22px;display:flex;gap:3px;padding:5px}
+.toolbar button,.zoom button{width:41px;height:41px;border-radius:11px}
+.toolbar svg{width:20px;height:20px}
+.separator{width:1px;height:23px;background:var(--line);align-self:center;margin:0 4px}
+#layers{top:86px;right:24px;width:214px;padding:15px 17px;border-radius:14px}
+#layers h2{margin:0 0 9px;font-size:14px;font-weight:650;display:flex;justify-content:space-between;align-items:center}
+#layers h2 button{color:#557e7d;font-size:12px;padding:6px;border-radius:5px;font-weight:500}
+#layers label{border-top:1px solid #dfe3dc;display:flex;font-size:13px;font-weight:500;justify-content:space-between;align-items:center;cursor:pointer;height:40px}
+#layers input{appearance:none;margin:0;width:30px;height:18px;border-radius:20px;background:#bfcac6;position:relative;cursor:pointer}
+#layers input:checked{background:#297870}#layers input:before{content:'';position:absolute;width:14px;height:14px;left:2px;top:2px;background:white;border-radius:50%;transition:transform .15s}
+#layers input:checked:before{transform:translateX(12px)}
+#views{left:50%;bottom:25px;transform:translateX(-50%);display:flex;gap:3px;padding:6px}
+#views button{font-weight:550;padding:0 16px;height:44px;border-radius:11px;font-size:14px;letter-spacing:.4px}
+#views button[aria-pressed=true] svg{color:#f0d4a3}
+.zoom{bottom:25px;right:24px;display:flex;flex-direction:column;padding:4px;gap:1px}
+#tip{left:24px;bottom:29px;position:fixed;font-size:12px;color:#fcfdfb;letter-spacing:.4px;text-shadow:0 1px 3px #000,0 2px 7px #11252a;pointer-events:none}
+#help{max-width:min(360px,90vw);top:86px;right:24px;padding:16px 19px;font-size:13px;line-height:1.9}
+#help strong{font-size:15px}#help p{margin:6px 0 2px}
+#notice{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:21px 30px;font-size:14px;line-height:1.7;width:max-content;max-width:90vw}
+[hidden]{display:none!important}
+@media(max-width:1330px){#tip{display:none}}
+@media(min-width:881px) and (max-width:1060px){#views button{padding:0 10px;font-size:13px}}
+@media(min-width:881px) and (max-width:950px){.zoom{bottom:98px}}
+@media(prefers-reduced-motion:reduce){button,#layers input:before{transition:none}}
+@media(max-width:880px){.brand{top:12px;left:12px;padding:9px;gap:8px}.logo{width:35px;height:35px}h1{font-size:15px}.eyebrow{font-size:9px;letter-spacing:.6px}.toolbar{top:12px;right:12px}.toolbar button{width:31px;height:34px}.separator{display:none}#views{bottom:13px;max-width:calc(100% - 18px);width:430px;gap:1px}#views button{flex:1;font-size:12px;flex-direction:column;gap:5px;height:52px;padding:0 3px}.zoom{right:12px;bottom:94px}#layers,#help{top:75px;right:12px}}
+@media(max-width:430px){.logo{display:none}#views button{font-size:11px;padding:0 1px;letter-spacing:0}}
+@media(max-width:880px){#views{width:510px}}
+@media(max-width:480px){body:not(.mapmode) #views{display:grid;grid-template-columns:repeat(4,1fr)}body:not(.mapmode) #views button{height:35px;flex-direction:row}#views svg{width:16px;height:16px}.zoom{bottom:109px}}
+
+.brand{padding:10px 12px;gap:12px}.brand .separator{height:32px}.brand h1{font-size:17px}
+#atlas{border-radius:10px;height:40px;padding:0 10px;font-size:14px;font-weight:600;background:#e0ebe5;color:#204941}
+#atlas:hover{background:#cee1d8}
+#atlas[aria-pressed=true]{color:#fff;background:var(--ink)}
+#maps{top:106px;left:24px;width:286px;padding:17px;max-height:calc(100% - 215px);overflow:auto}
+.maphead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.maphead h2{margin:0;font-size:16px}
+#fold{font-size:22px;border-radius:8px;height:25px;width:25px}
+#unfold{top:104px;left:24px;padding:12px 17px;font-size:13px;font-weight:600}
+#choices{display:grid;gap:8px}
+#choices button{text-align:left;justify-content:flex-start;background:#edf0e9;color:#274441;width:100%;padding:5px;gap:12px;border:1.5px solid transparent;border-radius:11px}
+#choices button:hover{background:#dce8de}
+#choices button[aria-pressed=true]{background:#dfede5;border-color:#327b69}
+#choices canvas{width:70px;height:53px;border-radius:6px;pointer-events:none}
+#choices strong{font-size:15px;font-weight:640;display:block}
+#choices small{font-size:11px;color:#62766e;display:block;margin-top:8px}
+#choices i{margin-left:auto;margin-right:8px;width:13px;height:13px;border:1px solid #abbeb6;border-radius:50%}
+#choices button[aria-pressed=true] i{background:#286957;border:3px solid #f5f9f5;outline:1px solid #286957}
+.terrain-info p{font-size:13px;line-height:1.65;margin:13px 0 11px}
+#values{display:flex;gap:0;justify-content:space-between;padding:10px 0;border-block:1px solid #d5dfd6}
+#values span{font-size:11px;color:#58746e;display:grid;gap:4px}
+#values b{color:#173b39;font-size:16px;letter-spacing:.3px;font-variant-numeric:tabular-nums}
+.terrain-info>small{display:block;font-size:10.5px;margin:10px 0;color:#566d66;line-height:1.55}
+#choose{font-size:14px;font-weight:600;background:var(--ink);color:#fff;width:100%;height:40px;border-radius:10px}
+#choose:hover{background:#32625d}#choose:disabled{background:#d8e7db;color:#276556;cursor:default}
+#saved{color:#536863;font-size:11px;text-align:center;margin-top:10px;line-height:1.3}
+body.mapmode .eyebrow:before{background:#458768}
+body.mapmode #tip{display:none}
+@media(max-height:770px){#maps{max-height:calc(100% - 166px);top:94px;padding:12px}#choices canvas{height:42px;width:62px}#choices button{padding:3px}.terrain-info p{margin:7px 0}#values{padding:6px 0}#choices{gap:5px}}
+@media(max-width:790px){.brand{padding:8px;gap:8px;top:10px;left:10px}.brand .separator,.logo,.eyebrow{display:none}.brand h1{font-size:13px;letter-spacing:0;margin:0}#atlas{height:34px;font-size:12px;padding:0 7px;gap:4px}#atlas svg{display:none}#maps,#unfold{top:72px;left:10px;max-height:calc(100% - 180px);width:249px;padding:12px}#unfold{width:auto}#layers,#help{z-index:4}.toolbar{right:8px}.terrain-info p{font-size:12px}#choices canvas{width:58px;height:40px}.toolbar button{width:28px}#choices button{padding:4px}.maphead{margin-bottom:7px}}
+@media(max-width:360px){.brand h1{font-size:12px}#atlas{padding:0 4px}.toolbar{padding:3px;gap:0}}
+#toGame,#continueSetup{color:var(--ink);text-decoration:none}
+#toGame{display:flex;align-items:center;gap:3px;white-space:nowrap;min-height:30px}
+#toGame:hover,#continueSetup:hover{color:#256e68;text-decoration:underline}
+#continueSetup:not([hidden]){display:block;text-align:center;font-size:14px;font-weight:600;padding:11px 0 4px}
+@media(max-width:445px){.brand{gap:4px;padding:5px}.brand #toGame h1{font-size:12px}#toGame svg{width:15px}}
+@media(max-width:363px){#toGame h1{display:none}#toGame:after{content:"主菜单";font-size:12px}.brand{left:5px}#atlas{padding:0 4px}}
+</style></head>
+<body>
+<header class="floating brand">
+<svg class="logo" viewBox="0 0 40 40"><path d="M5 26h30M7 26V14l7-4v16m4 0V8l8-4v22m4 0V16l4 3v7" stroke-width="2"/><path d="M5 32q6-3 15 0t15 0" stroke="#ee8d68" stroke-width="2.5"/></svg>
+<a id="toGame" href="./index.html" title="回到游戏主菜单" aria-label="回到游戏主菜单"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg><div><h1>栖川 · 滨江片区</h1><div class="eyebrow">滨江样板　／　03</div></div></a>
+<div class="separator"></div>
+<button id="atlas" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></svg><span>开局地形</span></button>
+</header>
+<aside id="maps" class="floating" hidden aria-label="开局地形">
+  <div class="maphead"><h2>选择开局地形</h2><button id="fold" title="收起地形选择" aria-label="收起地形选择">‹</button></div>
+  <div id="choices"></div>
+  <div class="terrain-info">
+    <p id="profile"></p>
+    <div id="values"></div>
+    <small>按中央 1 km² 估算。缓地高于水面 2 米，坡度不超过 8%。</small>
+  </div>
+  <button id="choose"></button>
+  <a id="continueSetup" href="./index.html" hidden>在这片地形上新建城市　→</a>
+  <div id="saved" role="status"></div>
+</aside>
+<button class="floating" id="unfold" hidden>切换地形　›</button>
+<div class="toolbar floating" aria-label="显示工具">
+<button title="切换光照" aria-label="切换日间与傍晚光照" id="light" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+<button id="layerToggle" title="模型图层" aria-label="模型图层" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg></button>
+<div class="separator"></div>
+<button id="capture" title="保存无界面截图" aria-label="保存无界面截图"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button id="info" title="查看操作方法" aria-label="查看操作方法" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8C12.4 12 12 12 12 13.6M12 17h.01"/></svg></button>
+</div>
+<section id="layers" class="floating" hidden><h2>模型图层<button id="showAll">全部显示</button></h2></section>
+<aside id="help" class="floating" hidden><strong>浏览街区</strong><p>点左上角“开局地形”切换到未开发的地图。确认后保留开局选择，可随时返回样板。左键拖动旋转，右键拖动平移，滚轮缩放。触屏可单指旋转、双指平移和缩放。</p><p>双击模型定位，用数字键切换视角。按 H 隐藏或恢复界面，Esc 收起面板。</p><p>这是静态三维样板。建筑、街道、自然地形与简化车辆可以分层查看。相机按钮可保存干净的场景截图。</p></aside>
+<nav id="views" class="floating" aria-label="预设视角"></nav>
+<div class="zoom floating">
+<button title="复位视角" aria-label="复位视角" id="home"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg></button>
+<button title="放大" aria-label="放大" id="near"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+<button title="缩小" aria-label="缩小" id="far"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+</div>
+<div id="tip">拖动旋转　·　滚轮缩放　·　双击定位</div>
+<div id="notice" class="floating" role="status">正在生成栖川的三维街区…</div>
+<script type="module">
+/* CONTENT */
+</script></body></html>

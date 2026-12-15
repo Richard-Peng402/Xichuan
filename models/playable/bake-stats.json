@@ -1,0 +1,93 @@
+{
+  "parcels": 1437,
+  "meshes": 3317,
+  "input": 56709148,
+  "hidden": 5879864,
+  "degenerate": 0,
+  "vertices": 84435968,
+  "used": 76493128,
+  "shaded": 56437072,
+  "raw": 83582837,
+  "packed": 12129896,
+  "baselinePacked": 14085092,
+  "smaller": 3204,
+  "bins": {
+    "roads": {
+      "meshes": 814,
+      "input": 8446465,
+      "hidden": 378265,
+      "vertices": 16172149,
+      "used": 15619294
+    },
+    "terrain": {
+      "meshes": 13,
+      "input": 13345376,
+      "hidden": 0,
+      "vertices": 6690596,
+      "used": 6690596
+    },
+    "water": {
+      "meshes": 4,
+      "input": 930496,
+      "hidden": 614582,
+      "vertices": 468048,
+      "used": 166634
+    },
+    "cars": {
+      "meshes": 13,
+      "input": 47348,
+      "hidden": 6172,
+      "vertices": 68964,
+      "used": 62112
+    },
+    "wild": {
+      "meshes": 21,
+      "input": 3428,
+      "hidden": 0,
+      "vertices": 6996,
+      "used": 6996
+    },
+    "buildings": {
+      "meshes": 2361,
+      "input": 33741225,
+      "hidden": 4872422,
+      "vertices": 60625861,
+      "used": 53556555
+    },
+    "plants": {
+      "meshes": 12,
+      "input": 5376,
+      "hidden": 0,
+      "vertices": 3312,
+      "used": 3312
+    },
+    "public": {
+      "meshes": 66,
+      "input": 187712,
+      "hidden": 8347,
+      "vertices": 397242,
+      "used": 384955
+    },
+    "pond": {
+      "meshes": 6,
+      "input": 246,
+      "hidden": 0,
+      "vertices": 492,
+      "used": 492
+    },
+    "stock": {
+      "meshes": 6,
+      "input": 1212,
+      "hidden": 76,
+      "vertices": 1660,
+      "used": 1534
+    },
+    "glass": {
+      "meshes": 1,
+      "input": 264,
+      "hidden": 0,
+      "vertices": 648,
+      "used": 648
+    }
+  }
+}
